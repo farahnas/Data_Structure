@@ -1,0 +1,52 @@
+# Build directories
+/build/
+/build-*/
+
+# Qt Creator files
+*.user
+*.user.*
+*.pro.user
+*.pro.user.*
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled binary files
+*.exe
+*.out
+*.app
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# Generated Qt files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Logs and temporary files
+*.log
+
+# Mac OS
+.DS_Store
+
+# Windows thumbnail cache
+Thumbs.db
+
+# QtCreator autosave
+*.autosave
+
+# VSCode or CLion
+.vscode/
+.idea/
+
